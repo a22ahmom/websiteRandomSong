@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Daily Song</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #111;
+      color: #fff;
+      font-family: sans-serif;
+    }
+    button {
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #1db954;
+      color: white;
+    }
+    audio {
+      display: none; /* hide audio controls */
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Welcome 🎵</h1>
+    <button id="start">Enter Site</button>
+  </div>
+
+  <audio id="player"></audio>
+
+  <!-- link to your JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
